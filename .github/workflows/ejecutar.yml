@@ -1,0 +1,28 @@
+name: Ejecutar ComercioVentas (consola)
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  correr:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el código
+        uses: actions/checkout@v4
+
+      - name: Instalar Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Compilar
+        run: |
+          mkdir -p out
+          javac -encoding UTF-8 -d out -sourcepath src/main/java src/main/java/com/comercioventas/app/Main.java
+
+      - name: Ejecutar el menú de consola (demo automática)
+        run: |
+          printf '12\n\n3\n1\n\n8\n\n0\nn\n' | java -cp out com.comercioventas.app.Main
