@@ -1,0 +1,14 @@
+# Compilados (se regeneran al ejecutar)
+out/
+target/
+*.class
+
+# IDE
+nbproject/private/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Datos locales de la tienda (se crean al guardar)
+tienda_datos.xml
