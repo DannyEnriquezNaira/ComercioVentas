@@ -21,7 +21,7 @@ Todas las estructuras y algoritmos están hechos a mano, sin `java.util.Collecti
 ## Cómo ejecutar
 
 Requisito: **JDK 17 o superior**. Ejecutar siempre desde la carpeta raíz del proyecto (usa `ia/` y crea `tienda_datos.xml` ahí).
-Ejecutar en Github. com  ir a terminal >> copiar bash ejecutar.sh >> enter 
+
 | Entorno | Comando |
 |---|---|
 | Windows | doble clic en `ejecutar.bat` |
