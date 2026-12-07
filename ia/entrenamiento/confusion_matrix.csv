@@ -1,0 +1,10 @@
+real_vs_predicha,consultar_precio,consultar_stock,emitir_boleta,historial_cliente,otro,reponer_stock,reporte_ventas,stock_bajo,ver_fila
+consultar_precio,44,0,0,0,3,0,0,1,0
+consultar_stock,2,45,0,0,1,0,0,0,0
+emitir_boleta,0,0,48,0,0,0,0,0,0
+historial_cliente,0,0,0,48,0,0,0,0,0
+otro,0,1,0,0,47,0,0,0,0
+reponer_stock,0,0,0,0,0,48,0,0,0
+reporte_ventas,9,0,0,7,9,0,23,0,0
+stock_bajo,0,0,0,0,1,0,1,46,0
+ver_fila,8,0,0,0,0,0,0,0,40

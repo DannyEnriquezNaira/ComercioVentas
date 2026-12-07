@@ -1,0 +1,110 @@
+# ComercioVentas
+
+**Simulación Algorítmica de Procesos Empresariales en Java — Comercio / Ventas (Tienda)**
+
+| | |
+|---|---|
+| Facultad | Ingeniería |
+| Carrera | Sistemas e Informática |
+| Curso | Algoritmos y Estructuras de Datos |
+| Docente | Romulo Walter Condori Bustincio |
+| Sede / Año | Arequipa · 2026 |
+| Integrantes | *(completar con nombres y usuario de GitHub)* |
+
+## Descripción
+
+Sistema de gestión de una tienda: inventario de productos, fila de clientes, ventas con boleta,
+historial por cliente (DNI) y un **asistente con IA** que entiende frases en lenguaje natural.
+Todas las estructuras y algoritmos están hechos a mano, sin `java.util.Collections`.
+
+## Cómo ejecutar
+
+Requisito: **JDK 17 o superior**. Ejecutar siempre desde la carpeta raíz del proyecto (usa `ia/` y crea `tienda_datos.xml` ahí).
+
+| Entorno | Comando |
+|---|---|
+| Windows | doble clic en `ejecutar.bat` |
+| Linux / macOS | `./ejecutar.sh` |
+| NetBeans | abrir la carpeta como proyecto Maven y ejecutar `com.comercioventas.app.Main` |
+
+Al iniciar pregunta con qué interfaz trabajar: **menú de consola** o **dashboard** (ventanas).
+Se abre una a la vez; los datos se comparten por `tienda_datos.xml`.
+Para una demostración rápida: opción 12 del menú de consola, o *Sistema > Cargar datos de ejemplo* en el dashboard.
+
+## Mapa del repositorio
+
+```
+ComercioVentas/
+├── README.md                    ← este archivo
+├── pom.xml · ejecutar.bat · ejecutar.sh
+├── docs/
+│   ├── README.md                ← índice de documentación
+│   ├── estructuras_y_algoritmos.md
+│   ├── pipeline_tecnico.md      ← estructuras y algoritmos: métodos y costos
+│   ├── diagrama_flujo.md
+│   ├── img/                     ← imágenes de la documentación
+│   ├── asistente_ia.md          ← detalle, métricas y reentrenamiento de la IA
+│   ├── informe_tecnico/         ← informe final (Word/PDF)
+│   └── capturas/                ← capturas de ejecución
+├── ia/
+│   ├── tienda_modelo.tds        ← modelo entrenado
+│   └── entrenamiento/           ← dataset, métricas y script de generación
+└── src/main/java/
+    ├── com/comercioventas/app/
+    │   ├── Main.java            ← punto de entrada
+    │   ├── ui/                  ← menú de consola y ventanas
+    │   ├── servicios/           ← ServicioTienda (lógica del negocio)
+    │   ├── modelo/              ← Producto, Venta, Cliente, Boleta…
+    │   ├── estructuras/         ← lista, cola, pila, árbol AVL, arreglos
+    │   ├── algoritmos/          ← ordenamiento y búsqueda
+    │   ├── persistencia/        ← guardado y carga en XML
+    │   └── ia/                  ← AsistenteIA e Informes
+    └── utp/transformerds/       ← motor Transformer (IA) del proyecto TransformerDS
+```
+
+## Pipeline técnico
+
+![Pipeline técnico de ComercioVentas en 5 etapas](docs/img/pipeline_5_etapas.png)
+
+![Estructuras y algoritmos de ComercioVentas](docs/img/pipeline_tecnico.png)
+
+El primer gráfico muestra las 5 etapas del proyecto con los métodos de estructuras y algoritmos;
+el segundo detalla cada estructura y algoritmo con sus métodos y costos (Big O), y cómo trabajan juntos en una venta.
+Detalle con archivos en [docs/pipeline_tecnico.md](docs/pipeline_tecnico.md).
+
+## Estructuras y algoritmos
+
+Resumen (detalle y costos en [docs/estructuras_y_algoritmos.md](docs/estructuras_y_algoritmos.md)):
+
+| Estructura / algoritmo | Uso en la tienda |
+|---|---|
+| Lista doble circular | Productos (orden de ingreso, recorrido adelante/atrás) y ventas |
+| Cola (FIFO) | Fila de clientes por atender |
+| Pila (LIFO) | Historial para Deshacer / Rehacer |
+| Árbol AVL | Índice de productos por ID y directorio de clientes por DNI |
+| Ordenamiento | Burbuja, inserción y QuickSort (recursivo) por ID, nombre, precio o stock |
+| Búsqueda | Secuencial (por nombre), binaria recursiva (por ID/DNI) y AVL |
+| Recursividad | QuickSort, búsqueda binaria, recorrido del AVL, valor total del inventario |
+
+El paquete `utp.transformerds` es el motor de IA (con sus propias estructuras en `alumno/`); la tienda usa las de `com.comercioventas.app.estructuras`.
+
+## Funcionalidades
+
+- **Productos:** ID automático por categoría (`L001`, `C002`…; un ID nunca se reutiliza), 9 categorías, filtro por categoría, no se repite el nombre dentro de una categoría, búsqueda por nombre sin distinguir tildes ni mayúsculas.
+- **Pedidos:** un cliente puede pedir varios productos; se genera una venta con todas las líneas. Es todo o nada: si falta stock cuando le toca el turno, no se vende nada y el cliente sale de la fila con el detalle.
+- **Boletas (simulación):** número consecutivo por venta, con operación gravada, IGV (18 %) y total. Documento de práctica, sin validez tributaria. Se pueden anular (devuelve el stock; queda en el historial como `ANULADA`).
+- **Clientes por DNI:** 8 dígitos, único; el nombre se guarda una sola vez. Historial de compras y total gastado por cliente.
+- **Búsqueda avanzada:** por producto (ID con AVL, ID binaria, nombre secuencial) o por DNI de cliente (AVL, binaria, secuencial).
+- **Deshacer / Rehacer:** agregar, eliminar, reponer, vender y anular. No se guardan en el XML.
+- **Persistencia:** `tienda_datos.xml`. Los XML antiguos se siguen cargando.
+
+## Asistente con IA
+
+Opción 16 de la consola y tarjeta *Asistente con IA* del dashboard. Se escribe en lenguaje natural
+(«cuánto cuesta la leche», «agrega 20 unidades de arroz», «historial del dni 45871236») y un modelo
+Transformer detecta la intención y ejecuta la operación en la tienda. Reponer stock pide confirmación.
+Detalles, métricas y reentrenamiento: [docs/asistente_ia.md](docs/asistente_ia.md).
+
+## Documentación
+
+Índice completo en [docs/README.md](docs/README.md).

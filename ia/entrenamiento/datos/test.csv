@@ -1,0 +1,433 @@
+id,texto,etiqueta
+t-te-0001,voy a necesitar calcetines calientes en invierno por la manana,otro
+t-te-0002,dame las boletas del dni 26342863,historial_cliente
+t-te-0003,necesito que quien espera,ver_fila
+t-te-0004,oye cuantos quedan de la lentejas por favor,consultar_stock
+t-te-0005,necesito que quien esta esperando para pagar por favor,ver_fila
+t-te-0006,por favor como va la caja hoy por favor,reporte_ventas
+t-te-0007,disculpa que esta escaso en la tienda rapido,stock_bajo
+t-te-0008,a como vendemos papel higienico,consultar_precio
+t-te-0009,oye incrementa la harina en 25 unidades,reponer_stock
+t-te-0010,"ayudame, cuales se estan agotando ahora",stock_bajo
+t-te-0011,imprime la boleta 24 por favor,emitir_boleta
+t-te-0012,oye cuanto se ha vendido hoy,reporte_ventas
+t-te-0013,por favor en via un correo electronico al tio jose que diga si lo puedo hacer,otro
+t-te-0014,hola consulta el historial del cliente 36429397,historial_cliente
+t-te-0015,agregar evento para una reunion con james,otro
+t-te-0016,disculpa actualiza el stock de un atun sumando 58,reponer_stock
+t-te-0017,ensename un video para hacer huevos con chorizo,otro
+t-te-0018,"ayudame, genera la boleta de la venta 14",emitir_boleta
+t-te-0019,oye genera la boleta de la venta 57,emitir_boleta
+t-te-0020,"ayudame, cuales productos se agotaron rapido",stock_bajo
+t-te-0021,hola necesito saber cuantos las keke nos quedan,consultar_stock
+t-te-0022,necesito que cuanto llevamos recaudado,reporte_ventas
+t-te-0023,cual es el valor de la limon ahora,consultar_precio
+t-te-0024,productos con poca existencia,stock_bajo
+t-te-0025,disculpa cuales productos se agotaron gracias,stock_bajo
+t-te-0026,dame las boletas del dni 14557188,historial_cliente
+t-te-0027,"ayudame, cuantas unidades de el jugo de naranja tenemos en el almacen",consultar_stock
+t-te-0028,revisa la fila de atencion,ver_fila
+t-te-0029,"ayudame, necesito saber el stock de arroz rapido",consultar_stock
+t-te-0030,consulta el historial del cliente 65527512,historial_cliente
+t-te-0031,"ayudame, a cuanto la unidad de la shampoo",consultar_precio
+t-te-0032,disculpa necesito saber cuantos un harina nos quedan,consultar_stock
+t-te-0033,que podria hacer para cenar,otro
+t-te-0034,revisa la fila de atencion rapido,ver_fila
+t-te-0035,por favor incrementa queso fresco en 25 unidades por favor,reponer_stock
+t-te-0036,como esta el tiempo esta semana,otro
+t-te-0037,hola precio de la pescado rapido,consultar_precio
+t-te-0038,oye historial de compras del dni 37411006,historial_cliente
+t-te-0039,necesito que busca el historial del cliente 53848998 gracias,historial_cliente
+t-te-0040,poner alarma despertador el jueves a las siete de la manana,otro
+t-te-0041,poner mi alarma a las doce del mediodia,otro
+t-te-0042,oye consulta el historial del cliente 21259746 por favor,historial_cliente
+t-te-0043,oye incrementa jabon en 24 unidades,reponer_stock
+t-te-0044,necesito que a como vendemos una chocolate,consultar_precio
+t-te-0045,disculpa quien espera por favor,ver_fila
+t-te-0046,necesito que que cuesta atun,consultar_precio
+t-te-0047,disculpa como va la caja hoy rapido,reporte_ventas
+t-te-0048,oye quien esta primero en la fila,ver_fila
+t-te-0049,"ayudame, guarda 49 unidades nuevas de las arroz por favor",reponer_stock
+t-te-0050,oye lista lo que casi no queda,stock_bajo
+t-te-0051,por favor precio de la yogurt ahora,consultar_precio
+t-te-0052,sumale 35 a el pescado gracias,reponer_stock
+t-te-0053,incrementa esponja en 55 unidades gracias,reponer_stock
+t-te-0054,por favor cual es el precio de venta de las papel higienico,consultar_precio
+t-te-0055,pon musica rap,otro
+t-te-0056,hola cuanto llevamos recaudado por favor,reporte_ventas
+t-te-0057,escribe un correo electronico a daniel hola que planes tienes hoy,otro
+t-te-0058,"ayudame, necesito saber el stock de las papas fritas",consultar_stock
+t-te-0059,hola consulta cuanto tenemos de los carne molida,consultar_stock
+t-te-0060,guarda 36 unidades nuevas de el pan frances rapido,reponer_stock
+t-te-0061,hola a cuanto la unidad de una gaseosa por favor,consultar_precio
+t-te-0062,disculpa guarda 31 unidades nuevas de mermelada,reponer_stock
+t-te-0063,por favor necesito la boleta numero 11 rapido,emitir_boleta
+t-te-0064,necesito que necesito la boleta numero 20,emitir_boleta
+t-te-0065,por favor imprime la boleta 32,emitir_boleta
+t-te-0066,pon senorita de abraham mateo,otro
+t-te-0067,necesito que cuanto se ha vendido hoy,reporte_ventas
+t-te-0068,incrementa las sal en 49 unidades,reponer_stock
+t-te-0069,hola imprime la boleta 59 por favor,emitir_boleta
+t-te-0070,historial de compras del dni 13177689 gracias,historial_cliente
+t-te-0071,por favor incrementa la atun en 47 unidades gracias,reponer_stock
+t-te-0072,cuanto llevamos recaudado,reporte_ventas
+t-te-0073,necesito que cual es el valor de la keke,consultar_precio
+t-te-0074,disculpa necesito saber el stock de los atun,consultar_stock
+t-te-0075,por favor incrementa gaseosa en 44 unidades,reponer_stock
+t-te-0076,a cuanto sale la unidad de la cerveza por favor,consultar_precio
+t-te-0077,necesito la boleta numero 13,emitir_boleta
+t-te-0078,disculpa revisa la fila de atencion por favor,ver_fila
+t-te-0079,necesito que necesito la boleta numero 31,emitir_boleta
+t-te-0080,"ayudame, que es lo que mas sale gracias",reporte_ventas
+t-te-0081,necesito que revisa la fila de atencion por favor,ver_fila
+t-te-0082,oye productos con poca existencia,stock_bajo
+t-te-0083,cuantos quedan de fideos rapido,consultar_stock
+t-te-0084,"ayudame, cuales se estan agotando por favor",stock_bajo
+t-te-0085,crea un evento reunion en mi calendario,otro
+t-te-0086,consulta cuanto tenemos de cafe ahora,consultar_stock
+t-te-0087,cuales se estan agotando,stock_bajo
+t-te-0088,oye muestrame los articulos con inventario bajo,stock_bajo
+t-te-0089,quien esta esperando para pagar ahora,ver_fila
+t-te-0090,necesito que como va la caja hoy gracias,reporte_ventas
+t-te-0091,actualiza el stock de una pan integral sumando 13,reponer_stock
+t-te-0092,por favor a cuanto la unidad de la queso edam gracias,consultar_precio
+t-te-0093,"ayudame, genera la boleta de la venta 42 gracias",emitir_boleta
+t-te-0094,hola cuanto se ha vendido hoy,reporte_ventas
+t-te-0095,cuantas unidades de huevos tenemos en el almacen gracias,consultar_stock
+t-te-0096,por favor cuales se estan agotando por favor,stock_bajo
+t-te-0097,hola guarda 52 unidades nuevas de el cafe,reponer_stock
+t-te-0098,guarda 7 unidades nuevas de platanos,reponer_stock
+t-te-0099,oye necesito la boleta numero 15,emitir_boleta
+t-te-0100,precio de chocolate,consultar_precio
+t-te-0101,necesito la boleta numero 56,emitir_boleta
+t-te-0102,por favor cuanto llevamos recaudado,reporte_ventas
+t-te-0103,por favor necesito la boleta numero 59,emitir_boleta
+t-te-0104,componer una respuesta al ultimo correo electronico,otro
+t-te-0105,hola busca el historial del cliente 20906601,historial_cliente
+t-te-0106,disculpa imprime la boleta 29,emitir_boleta
+t-te-0107,disculpa cuanto me queda de un limon gracias,consultar_stock
+t-te-0108,por favor guarda 54 unidades nuevas de esponja gracias,reponer_stock
+t-te-0109,necesito que quien esta primero en la fila,ver_fila
+t-te-0110,disculpa cuantos quedan de un cafe gracias,consultar_stock
+t-te-0111,quien espera por favor,ver_fila
+t-te-0112,hola pasa el historial del cliente de dni 60067051,historial_cliente
+t-te-0113,por favor busca el historial del cliente 30070866,historial_cliente
+t-te-0114,que cuesta la galletas,consultar_precio
+t-te-0115,enviar este correo electronico para responder a los ultimos correos electronicos,otro
+t-te-0116,oye pasa el historial del cliente de dni 34658223 rapido,historial_cliente
+t-te-0117,por favor incrementa carne molida en 41 unidades,reponer_stock
+t-te-0118,"ayudame, saca la boleta 45",emitir_boleta
+t-te-0119,disculpa dime el monto total de ventas,reporte_ventas
+t-te-0120,disculpa pasa el historial del cliente de dni 25965300 rapido,historial_cliente
+t-te-0121,por favor quien espera,ver_fila
+t-te-0122,que esta escaso en la tienda ahora,stock_bajo
+t-te-0123,cuales se estan agotando ahora,stock_bajo
+t-te-0124,hola incrementa la cereal en 47 unidades,reponer_stock
+t-te-0125,hola precio cebolla,consultar_precio
+t-te-0126,oye busca el historial del cliente 74189341,historial_cliente
+t-te-0127,disculpa productos con poca existencia por favor,stock_bajo
+t-te-0128,por favor cuantos quedan de una jamon,consultar_stock
+t-te-0129,por favor cuanto se ha vendido hoy,reporte_ventas
+t-te-0130,queda huevos en el almacen por favor,consultar_stock
+t-te-0131,oye quien esta esperando para pagar,ver_fila
+t-te-0132,hola quien espera rapido,ver_fila
+t-te-0133,"ayudame, como va la caja hoy",reporte_ventas
+t-te-0134,necesito que incrementa cebolla en 4 unidades ahora,reponer_stock
+t-te-0135,cuanto me queda de una chifles por favor,consultar_stock
+t-te-0136,disculpa cuanto llevamos recaudado rapido,reporte_ventas
+t-te-0137,cual es el precio de venta de una keke gracias,consultar_precio
+t-te-0138,hola que cuesta una pescado ahora,consultar_precio
+t-te-0139,oye precio de los pan integral,consultar_precio
+t-te-0140,por favor cual es el valor de la detergente,consultar_precio
+t-te-0141,hola que cuesta la azucar,consultar_precio
+t-te-0142,dame las boletas del dni 30179169,historial_cliente
+t-te-0143,oye cola de clientes,ver_fila
+t-te-0144,por favor programe una reunion con david en bar imperfecto al mediodia,otro
+t-te-0145,"ayudame, que es lo que mas sale por favor",reporte_ventas
+t-te-0146,disculpa cuanto llevamos recaudado gracias,reporte_ventas
+t-te-0147,cuantas unidades de las jamon tenemos en el almacen,consultar_stock
+t-te-0148,oye quien esta primero en la fila ahora,ver_fila
+t-te-0149,oye cuantas unidades de un agua mineral tenemos en el almacen ahora,consultar_stock
+t-te-0150,disculpa como va la caja hoy,reporte_ventas
+t-te-0151,actualiza el stock de los salchicha sumando 6,reponer_stock
+t-te-0152,"ayudame, cola de clientes por favor",ver_fila
+t-te-0153,oye revisa la fila de atencion,ver_fila
+t-te-0154,oye historial de compras del dni 61060481,historial_cliente
+t-te-0155,"ayudame, dame la boleta 37 gracias",emitir_boleta
+t-te-0156,hola dime el monto total de ventas rapido,reporte_ventas
+t-te-0157,disculpa a como vendemos los atun ahora,consultar_precio
+t-te-0158,revisa la fila de atencion gracias,ver_fila
+t-te-0159,responder al correo electronico de pedro bermejo,otro
+t-te-0160,disculpa quien esta primero en la fila por favor,ver_fila
+t-te-0161,hola a cuanto sale la unidad de gaseosa,consultar_precio
+t-te-0162,genera la boleta de la venta 24 ahora,emitir_boleta
+t-te-0163,hola muestrame los articulos con inventario bajo gracias,stock_bajo
+t-te-0164,necesito que necesito la boleta numero 57 gracias,emitir_boleta
+t-te-0165,cuales productos se agotaron ahora,stock_bajo
+t-te-0166,quien espera rapido,ver_fila
+t-te-0167,por favor cuales se estan agotando,stock_bajo
+t-te-0168,hola dame la boleta 28,emitir_boleta
+t-te-0169,hola cola de clientes,ver_fila
+t-te-0170,reanuda nacido para correr,otro
+t-te-0171,dime el pronostico del tiempo para hoy de madrid,otro
+t-te-0172,necesito que dime el monto total de ventas,reporte_ventas
+t-te-0173,consulta cuanto tenemos de las huevos por favor,consultar_stock
+t-te-0174,"ayudame, cual es el valor de un avena",consultar_precio
+t-te-0175,"ayudame, cuales productos se agotaron",stock_bajo
+t-te-0176,hola actualiza el stock de las lejia sumando 48,reponer_stock
+t-te-0177,por favor quien esta primero en la fila ahora,ver_fila
+t-te-0178,necesito que lista a los clientes que esperan,ver_fila
+t-te-0179,hola cuantos quedan de jabon,consultar_stock
+t-te-0180,a cuanto la unidad de la aceite,consultar_precio
+t-te-0181,a cuanto la unidad de un cafe,consultar_precio
+t-te-0182,necesito saber como hacer pimientos rellenos,otro
+t-te-0183,incrementa leche en 36 unidades por favor,reponer_stock
+t-te-0184,hola quien esta esperando para pagar,ver_fila
+t-te-0185,hola a cuanto sale la unidad de las cereal,consultar_precio
+t-te-0186,dicta un correo electronico,otro
+t-te-0187,me puedes conseguir una receta de atun,otro
+t-te-0188,oye dame la boleta 33,emitir_boleta
+t-te-0189,"ayudame, necesito la boleta numero 41",emitir_boleta
+t-te-0190,oye cual es el precio de venta de la zanahoria ahora,consultar_precio
+t-te-0191,disculpa cuales productos se agotaron,stock_bajo
+t-te-0192,oye incrementa un papas fritas en 25 unidades,reponer_stock
+t-te-0193,busca recetas de cocina,otro
+t-te-0194,"ayudame, como va la caja hoy rapido",reporte_ventas
+t-te-0195,disculpa productos con poca existencia,stock_bajo
+t-te-0196,tengo que levantarme a las diez manana,otro
+t-te-0197,dame las boletas del dni 51314068,historial_cliente
+t-te-0198,hola guarda 32 unidades nuevas de galletas,reponer_stock
+t-te-0199,que es lo que mas sale ahora,reporte_ventas
+t-te-0200,precio los atun por favor,consultar_precio
+t-te-0201,necesito que productos con poca existencia ahora,stock_bajo
+t-te-0202,hola genera la boleta de la venta 49 ahora,emitir_boleta
+t-te-0203,por favor busca el historial del cliente 10952902 ahora,historial_cliente
+t-te-0204,hola dime el monto total de ventas,reporte_ventas
+t-te-0205,oye actualiza el stock de pollo sumando 39,reponer_stock
+t-te-0206,por favor guarda 58 unidades nuevas de los cerveza,reponer_stock
+t-te-0207,"ayudame, como va la caja hoy por favor",reporte_ventas
+t-te-0208,quien esta primero en la fila gracias,ver_fila
+t-te-0209,imprime la boleta 19 ahora,emitir_boleta
+t-te-0210,disculpa actualiza el stock de los platanos sumando 32 rapido,reponer_stock
+t-te-0211,necesito que cuales se estan agotando,stock_bajo
+t-te-0212,oye que es lo que mas sale,reporte_ventas
+t-te-0213,oye como va la caja hoy ahora,reporte_ventas
+t-te-0214,hola cuanto me queda de el galletas,consultar_stock
+t-te-0215,hola quien espera,ver_fila
+t-te-0216,por favor guarda 24 unidades nuevas de detergente ahora,reponer_stock
+t-te-0217,hola que es lo que mas sale,reporte_ventas
+t-te-0218,cuanto llevamos recaudado ahora,reporte_ventas
+t-te-0219,necesito que genera la boleta de la venta 43 por favor,emitir_boleta
+t-te-0220,por favor productos con stock bajo ahora,stock_bajo
+t-te-0221,necesito que historial de compras del dni 61988204,historial_cliente
+t-te-0222,"ayudame, saca la boleta 10",emitir_boleta
+t-te-0223,disculpa muestrame la fila de clientes,ver_fila
+t-te-0224,por favor cual es el precio de venta de las queso edam ahora,consultar_precio
+t-te-0225,disculpa queda las salchicha en el almacen gracias,consultar_stock
+t-te-0226,quiero una reunion hasta las tres en punto,otro
+t-te-0227,disculpa a cuanto la unidad de atun,consultar_precio
+t-te-0228,disculpa necesito saber el stock de las sal,consultar_stock
+t-te-0229,"ayudame, dime el monto total de ventas ahora",reporte_ventas
+t-te-0230,queda mantequilla en el almacen,consultar_stock
+t-te-0231,necesito que que cuesta la queso fresco ahora,consultar_precio
+t-te-0232,productos con stock bajo gracias,stock_bajo
+t-te-0233,dame la boleta 16 rapido,emitir_boleta
+t-te-0234,por favor que es lo que mas sale,reporte_ventas
+t-te-0235,"ayudame, que es lo que mas sale",reporte_ventas
+t-te-0236,quien esta esperando para pagar rapido,ver_fila
+t-te-0237,disculpa consulta el historial del cliente 73652223 rapido,historial_cliente
+t-te-0238,necesito que saca la boleta 15,emitir_boleta
+t-te-0239,necesito que historial de compras del dni 37462131 rapido,historial_cliente
+t-te-0240,necesito la boleta numero 33 ahora,emitir_boleta
+t-te-0241,"ayudame, lista lo que casi no queda",stock_bajo
+t-te-0242,quien esta primero en la fila,ver_fila
+t-te-0243,disculpa productos con poca existencia ahora,stock_bajo
+t-te-0244,por favor quien esta esperando para pagar,ver_fila
+t-te-0245,oye guarda 36 unidades nuevas de los lejia,reponer_stock
+t-te-0246,dame la boleta 18,emitir_boleta
+t-te-0247,consulta cuanto tenemos de cebolla gracias,consultar_stock
+t-te-0248,por favor pon canciones que yo he comprado y puesto en favoritos,otro
+t-te-0249,disculpa a cuanto sale la unidad de pescado por favor,consultar_precio
+t-te-0250,oye cuantos quedan de el detergente ahora,consultar_stock
+t-te-0251,historial de compras del dni 61045435 por favor,historial_cliente
+t-te-0252,pon mi lista de spotify de baile,otro
+t-te-0253,"ayudame, necesito la boleta numero 28 ahora",emitir_boleta
+t-te-0254,este ultimo correo electronico debe ser respondido lo mas rapido posible,otro
+t-te-0255,disculpa que cuesta el carne molida,consultar_precio
+t-te-0256,a cuanto la unidad de pollo gracias,consultar_precio
+t-te-0257,disculpa dame las boletas del dni 73987563,historial_cliente
+t-te-0258,por favor queda las aceite en el almacen rapido,consultar_stock
+t-te-0259,hola dime el monto total de ventas ahora,reporte_ventas
+t-te-0260,imprime la boleta 25,emitir_boleta
+t-te-0261,por favor productos con poca existencia ahora,stock_bajo
+t-te-0262,disculpa cuales productos se agotaron por favor,stock_bajo
+t-te-0263,oye historial de compras del dni 24490214,historial_cliente
+t-te-0264,guarda 16 unidades nuevas de cereal,reponer_stock
+t-te-0265,va a llover el martes,otro
+t-te-0266,cola de clientes rapido,ver_fila
+t-te-0267,"ayudame, necesito saber el stock de el lentejas por favor",consultar_stock
+t-te-0268,por favor a como vendemos los aceite por favor,consultar_precio
+t-te-0269,muestrame los articulos con inventario bajo ahora,stock_bajo
+t-te-0270,a como vendemos limon por favor,consultar_precio
+t-te-0271,necesito que imprime la boleta 50,emitir_boleta
+t-te-0272,disculpa lista lo que casi no queda,stock_bajo
+t-te-0273,oye imprime la boleta 17,emitir_boleta
+t-te-0274,revisa la fila de atencion por favor,ver_fila
+t-te-0275,"ayudame, saca la boleta 52 gracias",emitir_boleta
+t-te-0276,oye que es lo que mas sale rapido,reporte_ventas
+t-te-0277,necesito que cuantas unidades de los queso edam tenemos en el almacen por favor,consultar_stock
+t-te-0278,disculpa a como vendemos la menestras,consultar_precio
+t-te-0279,pondras la musica,otro
+t-te-0280,disculpa cual es el valor de la cafe por favor,consultar_precio
+t-te-0281,muestrame la fila de clientes gracias,ver_fila
+t-te-0282,hay el atun disponible,consultar_stock
+t-te-0283,historial de compras del dni 64397163,historial_cliente
+t-te-0284,hola cuantos quedan de una aceitunas,consultar_stock
+t-te-0285,"ayudame, quien esta esperando para pagar por favor",ver_fila
+t-te-0286,recordar,otro
+t-te-0287,"ayudame, precio los limon rapido",consultar_precio
+t-te-0288,oye busca el historial del cliente 72484042,historial_cliente
+t-te-0289,hola queda un pescado en el almacen por favor,consultar_stock
+t-te-0290,oye dame las boletas del dni 70236523,historial_cliente
+t-te-0291,"ayudame, que es lo que mas sale rapido",reporte_ventas
+t-te-0292,"ayudame, incrementa los jabon en 27 unidades gracias",reponer_stock
+t-te-0293,necesito que cual es el valor de las queso fresco,consultar_precio
+t-te-0294,guarda 16 unidades nuevas de pan integral,reponer_stock
+t-te-0295,incrementa el esponja en 35 unidades gracias,reponer_stock
+t-te-0296,oye actualiza el stock de huevos sumando 7 gracias,reponer_stock
+t-te-0297,lista lo que casi no queda,stock_bajo
+t-te-0298,oye necesito saber el stock de una chifles,consultar_stock
+t-te-0299,"ayudame, cuanto me queda de las limon gracias",consultar_stock
+t-te-0300,que cuesta papel higienico gracias,consultar_precio
+t-te-0301,enviar respuesta,otro
+t-te-0302,oye que productos andan flojos de stock,stock_bajo
+t-te-0303,disculpa quien esta primero en la fila gracias,ver_fila
+t-te-0304,necesito que productos con stock bajo gracias,stock_bajo
+t-te-0305,historial de compras del dni 64481878 gracias,historial_cliente
+t-te-0306,necesito que cual es el valor de shampoo gracias,consultar_precio
+t-te-0307,hola cuantas unidades de la atun tenemos en el almacen,consultar_stock
+t-te-0308,cuales productos se agotaron,stock_bajo
+t-te-0309,cuanto se ha vendido hoy ahora,reporte_ventas
+t-te-0310,necesito que cola de clientes,ver_fila
+t-te-0311,cuales se estan agotando gracias,stock_bajo
+t-te-0312,necesito que muestrame la fila de clientes,ver_fila
+t-te-0313,"ayudame, necesito la boleta numero 40 por favor",emitir_boleta
+t-te-0314,"ayudame, dame las boletas del dni 20372961 por favor",historial_cliente
+t-te-0315,"ayudame, genera la boleta de la venta 15",emitir_boleta
+t-te-0316,por favor cuanto llevamos recaudado ahora,reporte_ventas
+t-te-0317,oye saca la boleta 47 por favor,emitir_boleta
+t-te-0318,oye actualiza el stock de mantequilla sumando 30,reponer_stock
+t-te-0319,necesito que dame la boleta 15 ahora,emitir_boleta
+t-te-0320,"ayudame, genera la boleta de la venta 47",emitir_boleta
+t-te-0321,hola dame la boleta 24,emitir_boleta
+t-te-0322,"ayudame, queda los salchicha en el almacen",consultar_stock
+t-te-0323,cual es la receta del pollo frito,otro
+t-te-0324,necesito que genera la boleta de la venta 54 ahora,emitir_boleta
+t-te-0325,hola cuanto llevamos recaudado,reporte_ventas
+t-te-0326,levantame a las ocho de la manana,otro
+t-te-0327,oye lista lo que casi no queda ahora,stock_bajo
+t-te-0328,disculpa a cuanto sale la unidad de las pescado rapido,consultar_precio
+t-te-0329,necesito que productos con poca existencia por favor,stock_bajo
+t-te-0330,"ayudame, como va la caja hoy ahora",reporte_ventas
+t-te-0331,pasa el historial del cliente de dni 63135241,historial_cliente
+t-te-0332,hola muestrame la fila de clientes,ver_fila
+t-te-0333,dame las boletas del dni 32917952,historial_cliente
+t-te-0334,oye a cuanto la unidad de la cebolla,consultar_precio
+t-te-0335,cuanto se ha vendido hoy,reporte_ventas
+t-te-0336,por favor dame las boletas del dni 18369309,historial_cliente
+t-te-0337,"ayudame, pasa el historial del cliente de dni 15896901 rapido",historial_cliente
+t-te-0338,va a llover esta semana,otro
+t-te-0339,oye muestrame la fila de clientes ahora,ver_fila
+t-te-0340,oye quien esta esperando para pagar rapido,ver_fila
+t-te-0341,dame la boleta 39,emitir_boleta
+t-te-0342,necesito que precio los papel higienico gracias,consultar_precio
+t-te-0343,hola cuales se estan agotando,stock_bajo
+t-te-0344,necesito saber el stock de la shampoo por favor,consultar_stock
+t-te-0345,productos con poca existencia por favor,stock_bajo
+t-te-0346,hola incrementa las chocolate en 27 unidades por favor,reponer_stock
+t-te-0347,disculpa cuanto me queda de un esponja ahora,consultar_stock
+t-te-0348,disculpa busca el historial del cliente 64974377,historial_cliente
+t-te-0349,historial de compras del dni 71673620 por favor,historial_cliente
+t-te-0350,busca el historial del cliente 60656980 rapido,historial_cliente
+t-te-0351,disculpa actualiza el stock de yogurt sumando 58,reponer_stock
+t-te-0352,"ayudame, cuanto me queda de huevos ahora",consultar_stock
+t-te-0353,disculpa productos con poca existencia gracias,stock_bajo
+t-te-0354,"ayudame, productos con poca existencia",stock_bajo
+t-te-0355,a cuanto la unidad de la lentejas,consultar_precio
+t-te-0356,hola saca la boleta 18,emitir_boleta
+t-te-0357,por favor necesito saber cuantos una limon nos quedan ahora,consultar_stock
+t-te-0358,por favor quien esta primero en la fila,ver_fila
+t-te-0359,hola busca el historial del cliente 16024487 gracias,historial_cliente
+t-te-0360,guarda 13 unidades nuevas de pan frances,reponer_stock
+t-te-0361,oye hay zanahoria disponible ahora,consultar_stock
+t-te-0362,hay queso fresco disponible por favor,consultar_stock
+t-te-0363,despiertame a las cinco de la manana esta semana,otro
+t-te-0364,por favor lista lo que casi no queda,stock_bajo
+t-te-0365,guarda 44 unidades nuevas de las azucar rapido,reponer_stock
+t-te-0366,como se cocina el pavo,otro
+t-te-0367,"ayudame, consulta cuanto tenemos de un lejia",consultar_stock
+t-te-0368,"ayudame, incrementa arroz en 28 unidades",reponer_stock
+t-te-0369,muestrame los articulos con inventario bajo,stock_bajo
+t-te-0370,me gustaria una hamburguesa con queso,otro
+t-te-0371,busca el historial del cliente 44783516,historial_cliente
+t-te-0372,"ayudame, lista a los clientes que esperan rapido",ver_fila
+t-te-0373,"ayudame, imprime la boleta 8 por favor",emitir_boleta
+t-te-0374,productos con stock bajo,stock_bajo
+t-te-0375,hay arroz disponible por favor,consultar_stock
+t-te-0376,dime el monto total de ventas,reporte_ventas
+t-te-0377,necesito que saca la boleta 29 gracias,emitir_boleta
+t-te-0378,oye cuanto llevamos recaudado ahora,reporte_ventas
+t-te-0379,que es lo que mas sale gracias,reporte_ventas
+t-te-0380,consulta el historial del cliente 43757990 por favor,historial_cliente
+t-te-0381,"ayudame, sumale 2 a arroz por favor",reponer_stock
+t-te-0382,consulta el historial del cliente 56943136 gracias,historial_cliente
+t-te-0383,disculpa que es lo que mas sale,reporte_ventas
+t-te-0384,envia una respuesta al correo que marco ha enviado esta manana con escrito cuatrocientos treinta,otro
+t-te-0385,guarda 29 unidades nuevas de aceite,reponer_stock
+t-te-0386,busca el historial del cliente 11820248 gracias,historial_cliente
+t-te-0387,necesito que genera la boleta de la venta 37 por favor,emitir_boleta
+t-te-0388,necesito que dame las boletas del dni 55102789 ahora,historial_cliente
+t-te-0389,hola actualiza el stock de los queso fresco sumando 7 gracias,reponer_stock
+t-te-0390,cuantas unidades de una keke tenemos en el almacen,consultar_stock
+t-te-0391,oye cuantos quedan de el mantequilla ahora,consultar_stock
+t-te-0392,necesito que muestrame la fila de clientes rapido,ver_fila
+t-te-0393,"ayudame, productos con poca existencia gracias",stock_bajo
+t-te-0394,quiero una alarma para las tres hoy,otro
+t-te-0395,incrementa papa en 41 unidades ahora,reponer_stock
+t-te-0396,responder a este correo,otro
+t-te-0397,precio la menestras rapido,consultar_precio
+t-te-0398,oye cuanto se ha vendido hoy por favor,reporte_ventas
+t-te-0399,"ayudame, quien espera",ver_fila
+t-te-0400,todo lo que hay en una tarta de santiago,otro
+t-te-0401,consulta el historial del cliente 42813533 por favor,historial_cliente
+t-te-0402,"ayudame, consulta cuanto tenemos de jamon",consultar_stock
+t-te-0403,oye guarda 40 unidades nuevas de los mantequilla gracias,reponer_stock
+t-te-0404,por favor dime el monto total de ventas,reporte_ventas
+t-te-0405,recuerdame ir a cenar con jose el viernes a las cinco de la tarde,otro
+t-te-0406,"ayudame, cuanto llevamos recaudado",reporte_ventas
+t-te-0407,cuanto llevamos recaudado gracias,reporte_ventas
+t-te-0408,consulta el historial del cliente 43482536 por favor,historial_cliente
+t-te-0409,tiempo en toledo,otro
+t-te-0410,pon una alarma para manana a las seis de la manana,otro
+t-te-0411,"ayudame, busca el historial del cliente 75043237",historial_cliente
+t-te-0412,hola historial de compras del dni 50063903,historial_cliente
+t-te-0413,imprime la boleta 44,emitir_boleta
+t-te-0414,disculpa incrementa keke en 51 unidades,reponer_stock
+t-te-0415,juega de nuevo por favor,otro
+t-te-0416,mi amigo juan me ha enviado una tarjeta de invitacion a su casa nueva dile gracias en su email,otro
+t-te-0417,sumale 30 a papa ahora,reponer_stock
+t-te-0418,oye queda pollo en el almacen,consultar_stock
+t-te-0419,busca el historial del cliente 13372040,historial_cliente
+t-te-0420,oye consulta el historial del cliente 12105003 gracias,historial_cliente
+t-te-0421,oye incrementa la gaseosa de litro en 25 unidades gracias,reponer_stock
+t-te-0422,necesito que lista a los clientes que esperan rapido,ver_fila
+t-te-0423,"ayudame, que esta escaso en la tienda",stock_bajo
+t-te-0424,lista lo que casi no queda ahora,stock_bajo
+t-te-0425,hola quien esta primero en la fila ahora,ver_fila
+t-te-0426,"ayudame, cuanto llevamos recaudado ahora",reporte_ventas
+t-te-0427,quien espera,ver_fila
+t-te-0428,por favor cual es el precio de venta de un papas fritas por favor,consultar_precio
+t-te-0429,hara menos de diez grados en madrid,otro
+t-te-0430,"ayudame, dame la boleta 46",emitir_boleta
+t-te-0431,por favor di al email que me ha enviado jorge que necesito el dinero ahora es urgente,otro
+t-te-0432,"ayudame, cuales se estan agotando rapido",stock_bajo

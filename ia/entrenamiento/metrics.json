@@ -1,0 +1,29 @@
+{
+  "particion": "test",
+  "modo": "simple",
+  "n": 432,
+  "exactitud": 0.90046296,
+  "macro_f1": 0.89567385,
+  "perdida": 0.43452360,
+  "epoca_seleccionada": 13,
+  "epocas_solicitadas": 14,
+  "lote": 16,
+  "tasa": 0.0015,
+  "semilla": 42,
+  "cambio_encoder_l2": 7.28988431,
+  "sha256_base": "d89a165dfad61a0d4ae22905e7474f8c442ca6430a8518804efc4e2af4c3863a",
+  "sha256_train": "a912f2543ed8f87ab5c6ad52e7ac913a30a4d4be3c604973e9699c99cf73b4a3",
+  "sha256_valid": "77473aed2bb5be69add718b7646ee544f682aea35da7ebf0e36fe477b265424e",
+  "sha256_test": "03bf653b360be80d4924a8d86780e04f0e627983e13eb6be158f1cdb87705cd3",
+  "por_clase": [
+    {"etiqueta": "consultar_precio", "soporte": 48, "precision": 0.69841270, "recall": 0.91666667, "f1": 0.79279279},
+    {"etiqueta": "consultar_stock", "soporte": 48, "precision": 0.97826087, "recall": 0.93750000, "f1": 0.95744681},
+    {"etiqueta": "emitir_boleta", "soporte": 48, "precision": 1.00000000, "recall": 1.00000000, "f1": 1.00000000},
+    {"etiqueta": "historial_cliente", "soporte": 48, "precision": 0.87272727, "recall": 1.00000000, "f1": 0.93203883},
+    {"etiqueta": "otro", "soporte": 48, "precision": 0.77049180, "recall": 0.97916667, "f1": 0.86238532},
+    {"etiqueta": "reponer_stock", "soporte": 48, "precision": 1.00000000, "recall": 1.00000000, "f1": 1.00000000},
+    {"etiqueta": "reporte_ventas", "soporte": 48, "precision": 0.95833333, "recall": 0.47916667, "f1": 0.63888889},
+    {"etiqueta": "stock_bajo", "soporte": 48, "precision": 0.97872340, "recall": 0.95833333, "f1": 0.96842105},
+    {"etiqueta": "ver_fila", "soporte": 48, "precision": 1.00000000, "recall": 0.83333333, "f1": 0.90909091}
+  ]
+}
