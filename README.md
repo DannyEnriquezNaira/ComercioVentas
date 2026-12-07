@@ -46,8 +46,6 @@ ComercioVentas/
 │   ├── diagrama_flujo.md
 │   ├── img/                     ← imágenes de la documentación
 │   ├── asistente_ia.md          ← detalle, métricas y reentrenamiento de la IA
-│   ├── informe_tecnico/         ← informe final (Word/PDF)
-│   └── capturas/                ← capturas de ejecución
 ├── ia/
 │   ├── tienda_modelo.tds        ← modelo entrenado
 │   └── entrenamiento/           ← dataset, métricas y script de generación
