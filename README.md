@@ -10,7 +10,7 @@
 | Curso | Algoritmos y Estructuras de Datos |
 | Docente | Romulo Walter Condori Bustincio |
 | Sede / Año | Arequipa · 2026 |
-| Integrantes | *(Danny Milagros Enriquez Naira)* |
+| Integrantes | *Danny Milagros Enriquez Naira* |
 
 ## Descripción
 
