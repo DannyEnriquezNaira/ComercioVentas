@@ -27,6 +27,7 @@ Requisito: **JDK 17 o superior**. Ejecutar siempre desde la carpeta raíz del pr
 | Windows | doble clic en `ejecutar.bat` |
 | Linux / macOS | `./ejecutar.sh` |
 | NetBeans | abrir la carpeta como proyecto Maven y ejecutar `com.comercioventas.app.Main` |
+| Github | `bash ejecutar.sh` |
 
 Al iniciar pregunta con qué interfaz trabajar: **menú de consola** o **dashboard** (ventanas).
 Se abre una a la vez; los datos se comparten por `tienda_datos.xml`.
