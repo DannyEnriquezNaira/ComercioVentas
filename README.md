@@ -1,4 +1,5 @@
 # ComercioVentas
+![Ejecución](https://github.com/DannyEnriquezNaira/ComercioVentas/actions/workflows/ejecutar.yml/badge.svg)
 
 **Simulación Algorítmica de Procesos Empresariales en Java — Comercio / Ventas (Tienda)**
 
@@ -104,6 +105,7 @@ Opción 16 de la consola y tarjeta *Asistente con IA* del dashboard. Se escribe 
 («cuánto cuesta la leche», «agrega 20 unidades de arroz», «historial del dni 45871236») y un modelo
 Transformer detecta la intención y ejecuta la operación en la tienda. Reponer stock pide confirmación.
 Detalles, métricas y reentrenamiento: [docs/asistente_ia.md](docs/asistente_ia.md).
+
 
 ## Documentación
 
