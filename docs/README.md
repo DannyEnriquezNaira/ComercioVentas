@@ -11,4 +11,4 @@
 
 ## Contenido que pide el informe técnico
 
-Portada · Introducción al negocio simulado · Diagrama de flujo o pseudocódigo · Descripción de los algoritmos aplicados · Capturas de ejecución · Conclusiones.
+Portada · Introducción al negocio simulado · Diagrama de flujo o pseudocódigo · Descripción de los algoritmos aplicados · Conclusiones.
