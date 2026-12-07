@@ -17,7 +17,7 @@ Ejemplos: `cuánto cuesta la leche` · `cuántas unidades de arroz quedan` · `q
 `agrega 20 unidades de gaseosa` · `cuánto hemos vendido` · `historial del dni 45871236` ·
 `muéstrame la boleta 1` · `quién sigue en la fila`
 
-## IA propia, sin conexiones externas
+## IA propia
 Todo corre dentro del programa: no usa internet, claves de API ni servicios de terceros. El asistente combina:
 1. El **Transformer propio** (TransformerDS, entrenado con el dataset de la tienda) que detecta la intención.
 2. **Reglas léxicas** que corrigen al modelo cuando la frase trae datos inequívocos (DNI, "boleta N", "precio", "stock"...).
