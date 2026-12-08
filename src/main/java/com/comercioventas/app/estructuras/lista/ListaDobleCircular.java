@@ -90,6 +90,6 @@ public class ListaDobleCircular<T> {
             arr[i] = a.dato;
             a = a.anterior;
         }
-        return arr;
+        return arr;                                                                      // Devuelve los elementos en orden inverso.
     }
 }
