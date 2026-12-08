@@ -62,7 +62,7 @@ public final class Ordenamiento {
 
     private static <T> void intercambiar(T[] a, int i, int j) {
         T tmp = a[i];
-        a[i] = a[j];
-        a[j] = tmp;
+        a[i] = a[j];                                   
+        a[j] = tmp;                                    // Coloca el elemento guardado en la segunda posición.
     }
 }
