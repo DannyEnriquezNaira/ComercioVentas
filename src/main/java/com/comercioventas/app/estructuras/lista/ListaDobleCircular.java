@@ -71,7 +71,7 @@ public class ListaDobleCircular<T> {
 
     /** Recorrido hacia adelante (orden de ingreso). */
     public T[] toArray(T[] modelo) {
-        T[] arr = Arreglos.crear(modelo, tamanio);
+        T[] arr = Arreglos.crear(modelo, tamanio);                                       // Crea un arreglo del tamaño de la lista.
         if (cabeza == null) return arr;
         NodoLista<T> a = cabeza;                                                         // Comienza desde el primer nodo.
         for (int i = 0; i < tamanio; i++) {
