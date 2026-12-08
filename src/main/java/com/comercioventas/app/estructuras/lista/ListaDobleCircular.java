@@ -87,7 +87,7 @@ public class ListaDobleCircular<T> {
         if (cabeza == null) return arr;
         NodoLista<T> a = cabeza.anterior;
         for (int i = 0; i < tamanio; i++) {
-            arr[i] = a.dato;
+            arr[i] = a.dato;                                                             // Copia el dato del nodo actual al arreglo.
             a = a.anterior;                                                              // Retrocede al nodo anterior.
         }
         return arr;                                                                      // Devuelve los elementos en orden inverso.
