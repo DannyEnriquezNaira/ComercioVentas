@@ -115,6 +115,6 @@ public class ArbolAVL<V> {
         if (n == null) return;
         llenar(n.izq, arr, pos);
         arr[pos[0]++] = n.valor;
-        llenar(n.der, arr, pos);
+        llenar(n.der, arr, pos);                       // Recorre después el subárbol derecho.
     }
 }
