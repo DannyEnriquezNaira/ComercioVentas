@@ -51,9 +51,27 @@ Requisito: **JDK 17 o superior**. Ejecutar siempre desde la carpeta raíz del pr
 | NetBeans | abrir la carpeta como proyecto Maven y ejecutar `com.comercioventas.app.Main` |
 | Github | `bash ejecutar.sh` |
 
-Al iniciar pregunta con qué interfaz trabajar: **menú de consola** o **dashboard** (ventanas).
-Se abre una a la vez; los datos se comparten por `tienda_datos.xml`.
-Para una demostración rápida: opción 12 del menú de consola, o *Sistema > Cargar datos de ejemplo* en el dashboard.
+### Ejecutar desde GitHub
+1. En el repositorio, presiona **Code > Codespaces > Create codespace on main**.
+2. Espera a que cargue y, en la terminal, escribe:
+
+```bash
+bash ejecutar.sh
+```
+
+En Codespaces se usa el **menú de consola**, porque no tiene entorno gráfico. En una computadora puedes elegir entre consola o ventanas.
+
+Para una demostración rápida, usa la opción 12 del menú o *Sistema > Cargar datos de ejemplo* en las ventanas.
+
+### Ejecutar desde NetBeans
+1. Descarga el proyecto con **Code > Download ZIP** y descomprímelo.
+2. En NetBeans, selecciona **File > Open Project**.
+3. Elige la carpeta del proyecto que contiene `pom.xml` y presiona **Open Project**.
+4. Verifica que el proyecto use **JDK 17 o superior**.
+5. Presiona **Run Project** (F6). Si pide la clase principal, selecciona `com.comercioventas.app.Main`.
+6. Elige trabajar con el **dashboard** (ventanas) o la **consola**. Si eliges consola, escribe las opciones en el panel **Output**.
+7. Se abre una a la vez; los datos se comparten por `tienda_datos.xml`.
+8. Para una demostración rápida: opción 12 del menú de consola, o *Sistema > Cargar datos de ejemplo* en el dashboard.
 
 ## Mapa del repositorio
 
