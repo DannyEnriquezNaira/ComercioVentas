@@ -167,7 +167,12 @@ El proyecto está organizado en capas:
 | Danny Milagros Enriquez Naira (U22203509) | [DannyEnriquezNaira](https://github.com/DannyEnriquezNaira) | Asistente con IA, pruebas y documentación | __/30 | 25 % |
 | **Total** | | | **__** | **100 %** |
 
-  
+## Comentario del equipo
+
+Algunos commits de nuestros compañeros no quedaron guardados en el repositorio, por lo que el historial no refleja todo el trabajo de cada integrante.
+
+El código lo desarrollamos en grupo, reuniéndonos en nuestras horas libres para lograr que compilara. Una de las principales dificultades fue que no sabíamos cómo entrenar la IA del proyecto.
+
 ## Documentación
 [Documentación](docs/README.md)
 
