@@ -37,7 +37,7 @@ public class Cola<T> {
 
     public T verFrente() { return frente == null ? null : frente.dato; }
 
-    public void vaciar() { frente = null; fin = null; tamanio = 0; }
+    public void vaciar() { frente = null; fin = null; tamanio = 0; }        // Elimina todos los elementos y reinicia el tamaño.
 
     /** Del frente hacia el final, sin modificar la cola. */
     public T[] toArray(T[] modelo) {
