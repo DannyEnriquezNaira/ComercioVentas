@@ -7,7 +7,7 @@ on:
 
 jobs:
   correr:
-    runs-on: ubuntu-latest
+    runs-on: obuntu-latest
     steps:
       - name: Descargar el código
         uses: actions/checkout@v4
