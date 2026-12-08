@@ -45,6 +45,6 @@ public class Cola<T> {
         Nodo<T> a = frente;
         int i = 0;
         while (a != null) { arr[i++] = a.dato; a = a.siguiente; }
-        return arr;
+        return arr;                                                         // Devuelve el arreglo obtenido.
     }
 }
