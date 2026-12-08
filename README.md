@@ -147,6 +147,12 @@ El proyecto está organizado en capas:
 - Control de stock en las ventas, boletas con IGV y anulación con devolución de productos.
 - Historial de compras por DNI y opciones de deshacer y rehacer.
 - Asistente con IA que ejecuta operaciones a partir de frases en lenguaje natural.
+  
 ## Documentación
+[Documentación](docs/README.md)
 
-Índice completo en [docs/README.md](docs/README.md).
+## Repositorio
+[ComercioVentas en GitHub](https://github.com/DannyEnriquezNaira/ComercioVentas)
+
+## Video de YouTube
+[Ver video]()
