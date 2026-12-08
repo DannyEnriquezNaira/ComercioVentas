@@ -23,7 +23,7 @@ public final class Busqueda {
     private static <T> int binaria(T[] a, String buscado, Clave<T> clave, int ini, int fin) {
         if (ini > fin) return -1;                     // caso base: no existe
         int medio = ini + (fin - ini) / 2;           // Calcula la posición central del intervalo
-        int c = buscado.compareTo(clave.de(a[medio]));  
+        int c = buscado.compareTo(clave.de(a[medio]));     // Compara el valor buscado con la clave del elemento central.
         if (c == 0) return medio;                   // Si la comparación es cero, se encontró el elemento.
         if (c < 0) return binaria(a, buscado, clave, ini, medio - 1);  // Si el valor buscado es menor, continúa por la mitad izquierda.
         return binaria(a, buscado, clave, medio + 1, fin);  // Si es mayor, continúa por la mitad derecha.
