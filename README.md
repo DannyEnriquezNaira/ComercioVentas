@@ -12,6 +12,15 @@
 | Sede / Año | Arequipa · 2026 |
 | Integrantes | *Juan Miguel Tito Valdivia U24201402 - https://github.com/T1T0-1*<br>*Marlee Lucero Romero Pequeña U24212982 - https://github.com/Marlee-06*<br>*Julio Cesar Cardenas Quispe U24222988 - https://github.com/juliocq21*<br>*Danny Milagros Enriquez Naira U22203509 - https://github.com/DannyEnriquezNaira*|
 
+## Contribución de integrantes
+
+| Código | Nombre | Contribución |
+|:---:|---|:---:|
+| U24201402 | [Juan Miguel Tito Valdivia](https://github.com/T1T0-1) | 100% |
+| U24212982 | [Marlee Lucero Romero Pequeña](https://github.com/Marlee-06) | 100% |
+| U24222988 | [Julio Cesar Cardenas Quispe](https://github.com/juliocq21) | 100% |
+| U22203509 | [Danny Milagros Enriquez Naira](https://github.com/DannyEnriquezNaira) | 100% |
+
 ## Descripción
 
 Sistema de gestión de una tienda: inventario de productos, fila de clientes, ventas con boleta,
