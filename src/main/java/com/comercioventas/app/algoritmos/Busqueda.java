@@ -22,10 +22,10 @@ public final class Busqueda {
 
     private static <T> int binaria(T[] a, String buscado, Clave<T> clave, int ini, int fin) {
         if (ini > fin) return -1;                     // caso base: no existe
-        int medio = ini + (fin - ini) / 2;
-        int c = buscado.compareTo(clave.de(a[medio]));
+        int medio = ini + (fin - ini) / 2;           // Calcula la posición central del intervalo
+        int c = buscado.compareTo(clave.de(a[medio]));  
         if (c == 0) return medio;
         if (c < 0) return binaria(a, buscado, clave, ini, medio - 1);
-        return binaria(a, buscado, clave, medio + 1, fin);
+        return binaria(a, buscado, clave, medio + 1, fin); 
     }
 }
