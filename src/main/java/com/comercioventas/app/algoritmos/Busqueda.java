@@ -26,6 +26,6 @@ public final class Busqueda {
         int c = buscado.compareTo(clave.de(a[medio]));  
         if (c == 0) return medio;
         if (c < 0) return binaria(a, buscado, clave, ini, medio - 1);
-        return binaria(a, buscado, clave, medio + 1, fin); 
+        return binaria(a, buscado, clave, medio + 1, fin);  // Si es mayor, continúa por la mitad derecha.
     }
 }
