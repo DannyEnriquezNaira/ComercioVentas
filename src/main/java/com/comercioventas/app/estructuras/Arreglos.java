@@ -21,6 +21,6 @@ public final class Arreglos {
     public static <T> T[] quitar(T[] a, int pos) {
         T[] r = crear(a, a.length - 1);
         for (int i = 0, j = 0; i < a.length; i++) if (i != pos) r[j++] = a[i];
-        return r;
-    }
+        return r;                                     // Devuelve el arreglo sin el elemento seleccionado.           
+    }        
 }
