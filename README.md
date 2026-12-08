@@ -28,6 +28,18 @@ La solución permite administrar los productos, organizar a los clientes por ord
 
 Además, incorpora un asistente con inteligencia artificial que permite realizar consultas y operaciones escribiendo en lenguaje natural.
 
+## Objetivo del proyecto
+
+### Objetivo general
+Optimizar la gestión de una tienda mediante un sistema que integre el control de productos, la atención de clientes y las ventas, facilitando el trabajo diario y el acceso a la información.
+
+### Objetivos específicos
+- Organizar el inventario para mantener un control adecuado de los productos.
+- Agilizar la atención de los clientes y el registro de las ventas.
+- Facilitar la consulta del historial de compras.
+- Aplicar estructuras de datos y algoritmos para gestionar la información de manera eficiente.
+- Incorporar inteligencia artificial para simplificar la interacción con el sistema.
+  
 ## Cómo ejecutar
 
 Requisito: **JDK 17 o superior**. Ejecutar siempre desde la carpeta raíz del proyecto (usa `ia/` y crea `tienda_datos.xml` ahí).
@@ -115,7 +127,26 @@ Opción 16 de la consola y tarjeta *Asistente con IA* del dashboard. Se escribe 
 Transformer detecta la intención y ejecuta la operación en la tienda. Reponer stock pide confirmación.
 Detalles, métricas y reentrenamiento: [docs/asistente_ia.md](docs/asistente_ia.md).
 
+## Arquitectura y tecnologías utilizadas
+El proyecto está organizado en capas:
 
+| Capa | Paquete | Función |
+|---|---|---|
+| Interfaz | `ui` | Menú de consola y dashboard |
+| Lógica de negocio | `servicios` | Operaciones de la tienda |
+| Dominio | `modelo` | Producto, Venta, Cliente, Boleta |
+| Datos y algoritmos | `estructuras`, `algoritmos` | Estructuras, ordenamiento y búsqueda |
+| Persistencia | `persistencia` | Guardado y carga en XML |
+| Inteligencia artificial | `ia`, `utp.transformerds` | Asistente con modelo Transformer |
+
+**Tecnologías:** Java (JDK 17+), Maven, XML y GitHub.
+
+## Resultados alcanzados
+- Sistema de tienda con dos interfaces (consola y dashboard) que comparten los datos.
+- Estructuras y algoritmos propios, sin `java.util.Collections`.
+- Control de stock en las ventas, boletas con IGV y anulación con devolución de productos.
+- Historial de compras por DNI y opciones de deshacer y rehacer.
+- Asistente con IA que ejecuta operaciones a partir de frases en lenguaje natural.
 ## Documentación
 
 Índice completo en [docs/README.md](docs/README.md).
