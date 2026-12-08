@@ -173,6 +173,43 @@ Algunos commits de nuestros compañeros no quedaron guardados en el repositorio,
 
 El código lo desarrollamos en grupo, reuniéndonos en nuestras horas libres para lograr que compilara. Una de las principales dificultades fue que no sabíamos cómo entrenar la IA del proyecto.
 
+## Declaración de uso de inteligencia artificial
+
+El equipo **declara que sí utilizó herramientas de inteligencia artificial** durante el desarrollo del proyecto, **únicamente** en los dos aspectos que se detallan a continuación. El resto del proyecto (estructuras de datos, algoritmos, lógica de la tienda, interfaces, persistencia y documentación) fue desarrollado por el equipo sin uso de IA.
+
+### Herramientas de IA utilizadas
+
+- **Claude (Anthropic)**, asistente conversacional de IA.
+
+### Finalidad de su utilización
+
+1. **Entrenar el modelo de IA** del asistente de la tienda: orientación para preparar el dataset, entrenar, evaluar y reentrenar el modelo Transformer que detecta la intención de las frases escritas por el usuario.
+2. **Ejecutar el proyecto desde GitHub**: orientación para que el repositorio pueda ejecutarse correctamente en GitHub Codespaces mediante `bash ejecutar.sh`.
+
+### Componentes, archivos y secciones donde se utilizó
+
+| Finalidad | Archivos / secciones |
+|---|---|
+| Entrenamiento de la IA | `ia/entrenamiento/` (`generar_dataset.py`, `datos/train.csv`, `valid.csv`, `test.csv`, `metrics.json`, `confusion_matrix.csv`) y `ia/tienda_modelo.tds` |
+| Ejecución en GitHub | `ejecutar.sh` y la sección "Ejecutar desde GitHub" de este `README.md` |
+
+### Forma en que se incorporaron, modificaron y validaron los resultados
+
+- **Incorporación:** la IA se usó como guía. Las indicaciones recibidas se revisaron y las aplicó el equipo antes de incorporarlas al repositorio.
+- **Modificación:** el equipo adaptó el proceso al proyecto: el dataset de la tienda, las intenciones del asistente y la configuración de ejecución.
+- **Validación del modelo:** se evaluó con particiones separadas por plantilla de frase (1170 train, 360 valid y 432 test), de modo que validación y prueba usan formas de redactar que el entrenamiento no vio. En prueba, solo con el modelo, se obtuvo una exactitud de 90.05 % y un macro-F1 de 0.896. El dataset es sintético, lo que se reconoce como limitación.
+- **Validación de la ejecución:** se comprobó que el proyecto compila y funciona con el menú de consola en GitHub Codespaces, en NetBeans y con `ejecutar.bat` / `ejecutar.sh`.
+
+### Integrantes responsables
+
+- **Juan Miguel Tito Valdivia (U24201402, [@T1T0-1](https://github.com/T1T0-1)):** responsable del uso de la IA en el entrenamiento del modelo y su integración en el asistente.
+- **Danny Milagros Enriquez Naira (U22203509, [@DannyEnriquezNaira](https://github.com/DannyEnriquezNaira)):** responsable del uso de la IA para la ejecución del proyecto desde GitHub.
+
+### Responsabilidad académica
+
+El uso de inteligencia artificial no exime al equipo de comprender, explicar, modificar y sustentar el código presentado. Todos los integrantes pueden explicar el funcionamiento del proyecto, incluido el modelo del asistente y las estructuras de datos implementadas.
+
+
 ## Documentación
 [Documentación](docs/README.md)
 
