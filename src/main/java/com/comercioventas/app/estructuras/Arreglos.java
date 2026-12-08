@@ -14,7 +14,7 @@ public final class Arreglos {
         T[] r = crear(a, a.length + 1);
         for (int i = 0; i < a.length; i++) r[i] = a[i];
         r[a.length] = elemento;
-        return r;
+        return r;                                                                 // Devuelve el arreglo actualizado.
     }
 
     /** Copia del arreglo sin la posición indicada. */
