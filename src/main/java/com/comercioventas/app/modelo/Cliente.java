@@ -9,7 +9,7 @@ public class Cliente {
     public Cliente(String dni, String nombre, ItemPedido[] items) {
         this.dni = dni == null ? "" : dni;                                      // Asigna un DNI vacío si el valor es nulo.
         this.nombre = nombre;                                                   // Guarda el nombre del cliente.
-        this.items = items;
+        this.items = items;                                                     // Guarda los productos solicitados.
     }
 
     /** Cliente sin DNI (compatibilidad con datos antiguos). */
