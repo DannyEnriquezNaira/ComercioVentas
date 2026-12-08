@@ -177,36 +177,35 @@ El código lo desarrollamos en grupo, reuniéndonos en nuestras horas libres par
 
 El equipo **declara que sí utilizó herramientas de inteligencia artificial** durante el desarrollo del proyecto, **únicamente** en los dos aspectos que se detallan a continuación. El resto del proyecto (estructuras de datos, algoritmos, lógica de la tienda, interfaces, persistencia y documentación) fue desarrollado por el equipo sin uso de IA.
 
-## Declaración de uso de inteligencia artificial
-
-El equipo **declara que sí utilizó herramientas de inteligencia artificial** durante el desarrollo del proyecto, **únicamente** para elaborar los datos de entrenamiento del asistente con IA. El resto del proyecto (estructuras de datos, algoritmos, lógica de la tienda, interfaces, persistencia, documentación y ejecución en GitHub) fue desarrollado por el equipo sin uso de IA.
-
 ### Herramientas de IA utilizadas
 
 - **Claude (Anthropic)**, asistente conversacional de IA.
 
 ### Finalidad de su utilización
 
-El equipo no sabía cómo preparar los datos con los que debe responder el asistente. La IA se usó para orientar la elaboración de las **tablas de datos de entrenamiento**: frases de ejemplo que un usuario escribiría en la tienda, cada una asociada a la intención que el asistente debe reconocer (consultar precio, consultar stock, reponer stock, ver boletas, etc.).
+1. **Datos de entrenamiento del asistente con IA:** el equipo no sabía cómo preparar los datos con los que debe responder el asistente. La IA se usó para orientar la elaboración de las **tablas de entrenamiento**: frases de ejemplo que un usuario escribiría en la tienda, cada una asociada a la intención que el asistente debe reconocer (consultar precio, consultar stock, reponer stock, ver boletas, etc.).
+2. **Ejecución del proyecto desde GitHub:** orientación para que el repositorio pueda ejecutarse correctamente en GitHub Codespaces mediante `bash ejecutar.sh`.
 
 ### Componentes, archivos y secciones donde se utilizó
 
-| Componente | Archivos |
+| Finalidad | Archivos / secciones |
 |---|---|
-| Tablas de datos de entrenamiento | `ia/entrenamiento/datos/train.csv`, `valid.csv`, `test.csv` |
-| Generación de las tablas | `ia/entrenamiento/generar_dataset.py` |
+| Tablas de datos de entrenamiento | `ia/entrenamiento/datos/train.csv`, `valid.csv`, `test.csv` y `ia/entrenamiento/generar_dataset.py` |
+| Ejecución en GitHub | `ejecutar.sh` y la sección "Ejecutar desde GitHub" de este `README.md` |
 
-Con estos datos se entrenó el modelo del asistente (`ia/tienda_modelo.tds`).
+Con los datos de entrenamiento se entrenó el modelo del asistente (`ia/tienda_modelo.tds`).
 
 ### Forma en que se incorporaron, modificaron y validaron los resultados
 
-- **Incorporación:** la IA se usó como guía para estructurar las tablas. El equipo revisó el resultado antes de incorporarlo al repositorio.
-- **Modificación:** el equipo adaptó los datos a la tienda: productos, intenciones del asistente y formas de redactar las consultas.
-- **Validación:** los datos se separaron en entrenamiento (1170 filas), validación (360) y prueba (432), de modo que validación y prueba usan formas de redactar que el entrenamiento no vio. En prueba, solo con el modelo, se obtuvo una exactitud de 90.05 % y un macro-F1 de 0.896 (`ia/entrenamiento/metrics.json`). Los datos son sintéticos, lo que se reconoce como limitación.
+- **Incorporación:** la IA se usó como guía. El equipo revisó las indicaciones recibidas antes de incorporarlas al repositorio.
+- **Modificación:** el equipo adaptó los datos a la tienda (productos, intenciones del asistente y formas de redactar las consultas) y la configuración de ejecución al repositorio.
+- **Validación de los datos y del modelo:** los datos se separaron en entrenamiento (1170 filas), validación (360) y prueba (432), de modo que validación y prueba usan formas de redactar que el entrenamiento no vio. En prueba, solo con el modelo, se obtuvo una exactitud de 90.05 % y un macro-F1 de 0.896 (`ia/entrenamiento/metrics.json`). Los datos son sintéticos, lo que se reconoce como limitación.
+- **Validación de la ejecución:** se comprobó que el proyecto compila y funciona con el menú de consola en GitHub Codespaces, en NetBeans y con `ejecutar.bat` / `ejecutar.sh`.
 
 ### Integrantes responsables
 
 - **Juan Miguel Tito Valdivia (U24201402, [@T1T0-1](https://github.com/T1T0-1)):** responsable del uso de la IA en los datos de entrenamiento del asistente.
+- **Danny Milagros Enriquez Naira (U22203509, [@DannyEnriquezNaira](https://github.com/DannyEnriquezNaira)):** responsable del uso de la IA para la ejecución del proyecto desde GitHub.
 
 ### Responsabilidad académica
 
