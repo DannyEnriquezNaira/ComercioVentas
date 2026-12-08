@@ -162,7 +162,7 @@ El proyecto está organizado en capas:
 | Integrante | Usuario GitHub | Actividades realizadas | Evidencias o commits | Contribución (%) |
 |---|---|---|:---:|:---:|
 | Juan Miguel Tito Valdivia (U24201402) | [T1T0-1](https://github.com/T1T0-1) | Inventario, categorías, búsqueda y ordenamiento | __/_30 | 25 % |
-| Marlee Lucero Romero Pequeña (U24212982) | [Marlee-06](https://github.com/Marlee-06) | Fila de clientes, ventas, boletas e historial por DNI | __/30| 25 % |
+| Marlee Lucero Romero Pequeña (U24212982) | [Marlee-06](https://github.com/Marlee-06) | Fila de clientes, ventas, boletas e historial por DNI | 41/30| 25 % |
 | Julio Cesar Cardenas Quispe (U24222988) | [juliocq21](https://github.com/juliocq21) | Interfaces de consola y ventanas, y guardado en XML | __/30| 25 % |
 | Danny Milagros Enriquez Naira (U22203509) | [DannyEnriquezNaira](https://github.com/DannyEnriquezNaira) | Asistente con IA, pruebas y documentación | __/30 | 25 % |
 | **Total** | | | **__** | **100 %** |
