@@ -113,8 +113,8 @@ public class ArbolAVL<V> {
 
     private void llenar(Nodo<V> n, V[] arr, int[] pos) {
         if (n == null) return;
-        llenar(n.izq, arr, pos);
-        arr[pos[0]++] = n.valor;
+        llenar(n.izq, arr, pos);                       
+        arr[pos[0]++] = n.valor;                       // Guarda el valor y avanza a la siguiente posición.
         llenar(n.der, arr, pos);                       // Recorre después el subárbol derecho.
     }
 }
