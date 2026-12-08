@@ -4,7 +4,7 @@ import com.comercioventas.app.estructuras.Arreglos;
 
 /**
  * Cola FIFO enlazada hecha a mano (sin java.util.Queue).
- * Se usa para la fila de clientes: el primero en llegar es el primero en ser atendido.
+ * Se usa para la fila de clientes: el primero en llegar a la fila es el primero en ser atendido.
  */
 public class Cola<T> {
     private static class Nodo<T> {
