@@ -1,3 +1,4 @@
+/** En esta parte se utilizo IA para crearle una respuesta predeterminada para la creacion de la tabla id,texto,etiqueta  */
 id,texto,etiqueta
 t-tr-0001,cuales productos tienen menos de 2 unidades en stock rapido,stock_bajo
 t-tr-0002,disculpa necesito el historial de 31039278 rapido,historial_cliente
