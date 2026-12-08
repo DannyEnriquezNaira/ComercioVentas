@@ -10,7 +10,7 @@
 | Curso | Algoritmos y Estructuras de Datos |
 | Docente | Romulo Walter Condori Bustincio |
 | Sede / Año | Arequipa · 2026 |
-| Integrantes | *Danny Milagros Enriquez Naira* |
+| Integrantes | *Juan Miguel Tito Valdivia U24201402 - https://github.com/T1T0-1*<br>* Marlee Lucero Romero Pequeña U24212982 - https://github.com/Marlee-06*<br>*Julio Cesar Cardenas Quispe U24222988 - https://github.com/juliocq21*<br>*Danny Milagros Enriquez Naira U22203509 - https://github.com/DannyEnriquezNaira*|
 
 ## Descripción
 
