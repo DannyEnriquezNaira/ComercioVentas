@@ -21,11 +21,12 @@
 | U24222988 | [Julio Cesar Cardenas Quispe](https://github.com/juliocq21) | 100% |
 | U22203509 | [Danny Milagros Enriquez Naira](https://github.com/DannyEnriquezNaira) | 100% |
 
-## Descripción
+## Descripción de la solución implementada
+ComercioVentas es un sistema de gestión para tiendas que integra en una sola aplicación el control del inventario, la atención de clientes y el registro de ventas.
 
-Sistema de gestión de una tienda: inventario de productos, fila de clientes, ventas con boleta,
-historial por cliente (DNI) y un **asistente con IA** que entiende frases en lenguaje natural.
-Todas las estructuras y algoritmos están hechos a mano, sin `java.util.Collections`.
+La solución permite administrar los productos, organizar a los clientes por orden de llegada, generar boletas y consultar el historial de compras. El usuario puede trabajar desde un menú de consola o un dashboard con ventanas, y la información se conserva entre ejecuciones.
+
+Además, incorpora un asistente con inteligencia artificial que permite realizar consultas y operaciones escribiendo en lenguaje natural.
 
 ## Cómo ejecutar
 
