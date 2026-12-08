@@ -12,15 +12,6 @@
 | Sede / Año | Arequipa · 2026 |
 | Integrantes | *Juan Miguel Tito Valdivia U24201402 - https://github.com/T1T0-1*<br>*Marlee Lucero Romero Pequeña U24212982 - https://github.com/Marlee-06*<br>*Julio Cesar Cardenas Quispe U24222988 - https://github.com/juliocq21*<br>*Danny Milagros Enriquez Naira U22203509 - https://github.com/DannyEnriquezNaira*|
 
-## Contribución de integrantes
-
-| Código | Nombre | Contribución |
-|:---:|---|:---:|
-| U24201402 | [Juan Miguel Tito Valdivia](https://github.com/T1T0-1) | 100% |
-| U24212982 | [Marlee Lucero Romero Pequeña](https://github.com/Marlee-06) | 100% |
-| U24222988 | [Julio Cesar Cardenas Quispe](https://github.com/juliocq21) | 100% |
-| U22203509 | [Danny Milagros Enriquez Naira](https://github.com/DannyEnriquezNaira) | 100% |
-
 ## Descripción de la solución implementada
 ComercioVentas es un sistema de gestión para tiendas que integra en una sola aplicación el control del inventario, la atención de clientes y el registro de ventas.
 
@@ -165,6 +156,17 @@ El proyecto está organizado en capas:
 - Control de stock en las ventas, boletas con IGV y anulación con devolución de productos.
 - Historial de compras por DNI y opciones de deshacer y rehacer.
 - Asistente con IA que ejecuta operaciones a partir de frases en lenguaje natural.
+
+## Contribución de integrantes
+
+| Integrante | Usuario GitHub | Actividades realizadas | Evidencias o commits | Contribución (%) |
+|---|---|---|:---:|:---:|
+| Juan Miguel Tito Valdivia (U24201402) | [T1T0-1](https://github.com/T1T0-1) | *(completar)* | __/__ | 25 % |
+| Marlee Lucero Romero Pequeña (U24212982) | [Marlee-06](https://github.com/Marlee-06) | *(completar)* | __/__ | 25 % |
+| Julio Cesar Cardenas Quispe (U24222988) | [juliocq21](https://github.com/juliocq21) | *(completar)* | __/__ | 25 % |
+| Danny Milagros Enriquez Naira (U22203509) | [DannyEnriquezNaira](https://github.com/DannyEnriquezNaira) | *(completar)* | __/__ | 25 % |
+| **Total** | | | **__** | **100 %** |
+
   
 ## Documentación
 [Documentación](docs/README.md)
