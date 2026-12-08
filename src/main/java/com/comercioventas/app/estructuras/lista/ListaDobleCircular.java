@@ -9,7 +9,7 @@ import com.comercioventas.app.estructuras.Filtro;
  * Se usa para guardar los productos y las ventas de la tienda.
  */
 public class ListaDobleCircular<T> {
-    private NodoLista<T> cabeza;
+    private NodoLista<T> cabeza;                                                       
     private int tamanio;
 
     public boolean estaVacia() { return cabeza == null; }
@@ -78,7 +78,7 @@ public class ListaDobleCircular<T> {
             arr[i] = a.dato;
             a = a.siguiente;
         }
-        return arr;
+        return arr;                                                                      // Devuelve los elementos en orden de ingreso.
     }
 
     /** Recorrido hacia atrás (del último al primero): aprovecha el enlace doble. */
