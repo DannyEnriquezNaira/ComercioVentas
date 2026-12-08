@@ -161,10 +161,10 @@ El proyecto está organizado en capas:
 
 | Integrante | Usuario GitHub | Actividades realizadas | Evidencias o commits | Contribución (%) |
 |---|---|---|:---:|:---:|
-| Juan Miguel Tito Valdivia (U24201402) | [T1T0-1](https://github.com/T1T0-1) | Inventario, categorías, búsqueda y ordenamiento,Asistente con IA | __/_30 | 25 % |
-| Marlee Lucero Romero Pequeña (U24212982) | [Marlee-06](https://github.com/Marlee-06) | Fila de clientes, ventas, boletas e historial por DNI | 41/30| 25 % |
-| Julio Cesar Cardenas Quispe (U24222988) | [juliocq21](https://github.com/juliocq21) | Diseño y funcionalidad de interfaces de consola y ventanas | __/30| 25 % |
-| Danny Milagros Enriquez Naira (U22203509) | [DannyEnriquezNaira](https://github.com/DannyEnriquezNaira) | Guardado en XML , pruebas y documentación | __/30 | 25 % |
+| Juan Miguel Tito Valdivia (U24201402) | [T1T0-1](https://github.com/T1T0-1) | Inventario, categorías, búsqueda y ordenamiento,Asistente con IA | 40/_30 | 25 % |
+| Marlee Lucero Romero Pequeña (U24212982) | [Marlee-06](https://github.com/Marlee-06) | Fila de clientes, ventas, boletas e historial por DNI | 40/30| 25 % |
+| Julio Cesar Cardenas Quispe (U24222988) | [juliocq21](https://github.com/juliocq21) | Diseño y funcionalidad de interfaces de consola y ventanas | 40/30| 25 % |
+| Danny Milagros Enriquez Naira (U22203509) | [DannyEnriquezNaira](https://github.com/DannyEnriquezNaira) | Guardado en XML , pruebas y documentación | 40/30 | 25 % |
 | **Total** | | | **100** | **100 %** |
 
 ## Comentario del equipo
