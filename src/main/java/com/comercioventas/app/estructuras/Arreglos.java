@@ -19,7 +19,7 @@ public final class Arreglos {
 
     /** Copia del arreglo sin la posición indicada. */
     public static <T> T[] quitar(T[] a, int pos) {
-        T[] r = crear(a, a.length - 1);                                        
+        T[] r = crear(a, a.length - 1);                                          // Crea un arreglo con una posición menos.
         for (int i = 0, j = 0; i < a.length; i++) if (i != pos) r[j++] = a[i];   // Copia todos los elementos excepto el eliminado.
         return r;                                                                // Devuelve el arreglo sin el elemento seleccionado.           
     }        
