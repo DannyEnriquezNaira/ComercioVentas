@@ -14,7 +14,7 @@ public class Cliente {
 
     /** Cliente sin DNI (compatibilidad con datos antiguos). */
     public Cliente(String nombre, ItemPedido[] items) {
-        this("", nombre, items);
+        this("", nombre, items);                                                // Llama al constructor principal sin DNI.
     }
 
     /** Pedido de un solo producto (compatibilidad con datos antiguos). */
