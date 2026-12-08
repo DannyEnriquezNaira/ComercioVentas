@@ -35,7 +35,7 @@ public class Cola<T> {
         return d;
     }
 
-    public T verFrente() { return frente == null ? null : frente.dato; }
+    public T verFrente() { return frente == null ? null : frente.dato; }    // Consulta el primer elemento sin retirarlo.
 
     public void vaciar() { frente = null; fin = null; tamanio = 0; }        // Elimina todos los elementos y reinicia el tamaño.
 
