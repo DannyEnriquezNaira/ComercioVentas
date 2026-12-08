@@ -73,7 +73,7 @@ public class ListaDobleCircular<T> {
     public T[] toArray(T[] modelo) {
         T[] arr = Arreglos.crear(modelo, tamanio);
         if (cabeza == null) return arr;
-        NodoLista<T> a = cabeza;
+        NodoLista<T> a = cabeza;                                                         // Comienza desde el primer nodo.
         for (int i = 0; i < tamanio; i++) {
             arr[i] = a.dato;                                                             // Copia el dato del nodo actual al arreglo.
             a = a.siguiente;                                                             // Avanza al siguiente nodo.                                                          
