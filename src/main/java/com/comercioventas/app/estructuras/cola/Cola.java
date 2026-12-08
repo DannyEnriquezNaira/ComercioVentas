@@ -41,7 +41,7 @@ public class Cola<T> {
 
     /** Del frente hacia el final, sin modificar la cola. */
     public T[] toArray(T[] modelo) {
-        T[] arr = Arreglos.crear(modelo, tamanio);
+        T[] arr = Arreglos.crear(modelo, tamanio);                          // Crea un arreglo del tamaño de la cola.
         Nodo<T> a = frente;
         int i = 0;
         while (a != null) { arr[i++] = a.dato; a = a.siguiente; }           // Copia los datos de la cola al arreglo y avanza al siguiente nodo.
