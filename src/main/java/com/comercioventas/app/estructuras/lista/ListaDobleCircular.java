@@ -85,7 +85,7 @@ public class ListaDobleCircular<T> {
     public T[] toArrayInverso(T[] modelo) {
         T[] arr = Arreglos.crear(modelo, tamanio);
         if (cabeza == null) return arr;
-        NodoLista<T> a = cabeza.anterior;
+        NodoLista<T> a = cabeza.anterior;                                                // Comienza desde el último nodo.
         for (int i = 0; i < tamanio; i++) {
             arr[i] = a.dato;                                                             // Copia el dato del nodo actual al arreglo.
             a = a.anterior;                                                              // Retrocede al nodo anterior.
