@@ -75,8 +75,8 @@ public class ListaDobleCircular<T> {
         if (cabeza == null) return arr;
         NodoLista<T> a = cabeza;
         for (int i = 0; i < tamanio; i++) {
-            arr[i] = a.dato;
-            a = a.siguiente;
+            arr[i] = a.dato;                                                             // Copia el dato del nodo actual al arreglo.
+            a = a.siguiente;                                                             // Avanza al siguiente nodo.                                                          
         }
         return arr;                                                                      // Devuelve los elementos en orden de ingreso.
     }
