@@ -44,7 +44,7 @@ public class Cola<T> {
         T[] arr = Arreglos.crear(modelo, tamanio);
         Nodo<T> a = frente;
         int i = 0;
-        while (a != null) { arr[i++] = a.dato; a = a.siguiente; }
+        while (a != null) { arr[i++] = a.dato; a = a.siguiente; }           // Copia los datos de la cola al arreglo y avanza al siguiente nodo.
         return arr;                                                         // Devuelve el arreglo obtenido.
     }
 }
