@@ -56,7 +56,7 @@ public final class Ordenamiento {
                 i++;
             }
         }
-        intercambiar(a, i, fin);
+        intercambiar(a, i, fin);                       // Coloca el pivote en su posición definitiva.
         return i;
     }
 
