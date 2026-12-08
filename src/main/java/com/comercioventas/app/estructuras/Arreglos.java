@@ -13,7 +13,7 @@ public final class Arreglos {
     public static <T> T[] agregar(T[] a, T elemento) {
         T[] r = crear(a, a.length + 1);
         for (int i = 0; i < a.length; i++) r[i] = a[i];
-        r[a.length] = elemento;
+        r[a.length] = elemento;                                                   // Coloca el nuevo elemento al final.
         return r;                                                                 // Devuelve el arreglo actualizado.
     }
 
