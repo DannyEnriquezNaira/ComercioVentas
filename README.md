@@ -218,4 +218,4 @@ El uso de inteligencia artificial no exime al equipo de comprender, explicar, mo
 [ComercioVentas en GitHub](https://github.com/DannyEnriquezNaira/ComercioVentas)
 
 ## Video de YouTube
-[Ver video]()
+[Ver video](https://youtu.be/pWQPaguBF2E)
