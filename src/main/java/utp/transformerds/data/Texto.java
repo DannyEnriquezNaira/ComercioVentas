@@ -12,3 +12,5 @@ public final class Texto {
     public static String normalizar(String texto) {
         return Normalizer.normalize(texto, Normalizer.Form.NFKC).toLowerCase(Locale.ROOT);
     }
+    public static String clave(String texto) {
+        String normal = normalizar(texto);
