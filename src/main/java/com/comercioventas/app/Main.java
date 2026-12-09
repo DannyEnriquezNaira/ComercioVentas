@@ -33,3 +33,5 @@ public static void main(String[] args) {
                     "¿Con qué interfaz desea trabajar?\n(Se abre una sola a la vez)",
                     "Comercio / Ventas - Tienda", JOptionPane.DEFAULT_OPTION, JOptionPane.QUESTION_MESSAGE,
 
+                    null, opciones, opciones[0]);
+            if (r == JOptionPane.CLOSED_OPTION) { System.exit(0); return; }   // cerró el cuadro: no abrir nada
