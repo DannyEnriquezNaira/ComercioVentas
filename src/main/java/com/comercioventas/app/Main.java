@@ -23,4 +23,8 @@ public static void main(String[] args) {
         } catch (Exception e) {
             System.out.println("No se pudo leer " + RUTA_XML + ": " + e.getMessage());
         }
+        boolean usarDashboard = false;
+        if (GraphicsEnvironment.isHeadless()) {
+            System.out.println("(Este equipo no tiene entorno gráfico: se usará solo la consola.)");
+        } else {
 
