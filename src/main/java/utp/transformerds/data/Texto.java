@@ -14,3 +14,8 @@ public final class Texto {
     }
     public static String clave(String texto) {
         String normal = normalizar(texto);
+
+        String clave = SEPARADORES.matcher(normal).replaceAll(" ").strip();
+        return clave.isEmpty() ? normal.strip() : clave;
+    }
+}
