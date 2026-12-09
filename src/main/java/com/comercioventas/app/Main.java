@@ -41,4 +41,14 @@ public static void main(String[] args) {
         if (usarDashboard) {
             // true: al cerrar el dashboard pregunta si guarda y termina el programa
             VentanaPrincipal.abrir(servicio, true);
+            
+
+        } else {
+            new MenuConsola(servicio, false).iniciar();
+            System.exit(0);
+        }
+    }
+}
+
+
 
