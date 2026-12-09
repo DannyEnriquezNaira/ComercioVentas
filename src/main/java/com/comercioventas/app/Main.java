@@ -27,4 +27,9 @@ public static void main(String[] args) {
         if (GraphicsEnvironment.isHeadless()) {
             System.out.println("(Este equipo no tiene entorno gráfico: se usará solo la consola.)");
         } else {
+    
+            Object[] opciones = {"Dashboard (ventanas)", "Consola (menú)"};
+            int r = JOptionPane.showOptionDialog(null,
+                    "¿Con qué interfaz desea trabajar?\n(Se abre una sola a la vez)",
+                    "Comercio / Ventas - Tienda", JOptionPane.DEFAULT_OPTION, JOptionPane.QUESTION_MESSAGE,
 
