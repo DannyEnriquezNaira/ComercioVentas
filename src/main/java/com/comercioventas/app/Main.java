@@ -12,3 +12,5 @@ import java.awt.GraphicsEnvironment;
  * Se abre una sola interfaz a la vez: las ventanas o el menú de consola.
  * Se elige al iniciar; para cambiar de interfaz hay que cerrar y volver a ejecutar.
  */
+public class Main {
+    private static final String RUTA_XML = "tienda_datos.xml";
