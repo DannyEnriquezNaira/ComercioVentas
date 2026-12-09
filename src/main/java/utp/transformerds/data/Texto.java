@@ -6,3 +6,9 @@ import java.util.regex.Pattern;
 
 public final class Texto {
     private static final Pattern SEPARADORES = Pattern.compile("[^\\p{L}\\p{M}\\p{N}\\p{S}]+");
+
+    private Texto() {}
+
+    public static String normalizar(String texto) {
+        return Normalizer.normalize(texto, Normalizer.Form.NFKC).toLowerCase(Locale.ROOT);
+    }
