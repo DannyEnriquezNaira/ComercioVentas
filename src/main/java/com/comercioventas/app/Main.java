@@ -14,3 +14,13 @@ import java.awt.GraphicsEnvironment;
  */
 public class Main {
     private static final String RUTA_XML = "tienda_datos.xml";
+
+public static void main(String[] args) {
+        ServicioTienda servicio = new ServicioTienda(RUTA_XML);
+        try {
+            if (servicio.cargar()) System.out.println("Datos cargados desde " + RUTA_XML);
+            else System.out.println("No hay datos guardados todavía (use la opción 12 del menú o Sistema > Cargar datos de ejemplo).");
+        } catch (Exception e) {
+            System.out.println("No se pudo leer " + RUTA_XML + ": " + e.getMessage());
+        }
+
