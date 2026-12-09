@@ -35,3 +35,10 @@ public static void main(String[] args) {
 
                     null, opciones, opciones[0]);
             if (r == JOptionPane.CLOSED_OPTION) { System.exit(0); return; }   // cerró el cuadro: no abrir nada
+                        usarDashboard = (r == 0);
+        }
+
+        if (usarDashboard) {
+            // true: al cerrar el dashboard pregunta si guarda y termina el programa
+            VentanaPrincipal.abrir(servicio, true);
+
